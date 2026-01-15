@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Sporty Zimowe</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #eef3f8;
+            color: #333;
+        }
+        header {
+            background-color: #1e90ff;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        main {
+            display: flex;
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+            gap: 20px;
+        }
+        section {
+            flex: 3;
+        }
+        aside {
+            flex: 1;
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        aside img {
+            width: 67%;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+        .sport {
+            background: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #1e90ff;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #ddd;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sporty Zimowe</h1>
+    <p>Poznaj najpopularniejsze sporty zimowe</p>
+</header>
+
+<main>
+    <section>
+        <div class="sport">
+            <h2>Narciarstwo</h2>
+            <p>Narciarstwo to jeden z najpopularniejszych sportów zimowych, polegający na zjazdach po stokach.</p>
+        </div>
+
+        <div class="sport">
+            <h2>Snowboarding</h2>
+            <p>Snowboarding to jazda na jednej desce po śniegu.</p>
+        </div>
+
+        <div class="sport">
+            <h2>Łyżwiarstwo</h2>
+            <p>Łyżwiarstwo uprawiane jest na lodzie – rekreacyjnie lub sportowo.</p>
+        </div>
+
+        <div class="sport">
+            <h2>Hokej na lodzie</h2>
+            <p>Hokej to dynamiczna gra zespołowa z użyciem krążka.</p>
+        </div>
+    </section>
+
+    <aside>
+        <h3>Galeria</h3>
+        <img src="narciarstwo.jpg" alt="Narciarstwo">
+        <img src="snowboarding.jpg" alt="Snowboarding">
+        <img src="łyzwiarstwo.jpg" alt="Łyżwiarstwo">
+        <img src="hokej.jpg" alt="Hokej na lodzie">
+    </aside>
+</main>
+
+<footer>
+    <p>© 2026 Sporty Zimowe</p>
+</footer>
+
+</body>
+</html>
